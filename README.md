@@ -121,7 +121,7 @@ Press `q` to exit the preview or Ctrl+C in headless mode. `--threshold` is a max
 
 The June 2025 report states face recognition under 1 second in ideal lighting, 1.5–2 seconds in difficult lighting, QR decoding in 0.5–1 second, and overall response below 2 seconds. These are **author-reported observations**, not reproduced benchmarks. Sample counts, raw predictions, timing logs, and statistical methodology were not supplied.
 
-No verified accuracy percentage, FPS, power profile, or publication identifier is claimed by this repository. See [evaluation protocol](docs/EVALUATION.md) for the measurements needed to substantiate results.
+The original academic team project was published in the InRACS 2025 proceedings, IJIRT Volume 12, Issue 2 (July 2025), as [paper 182948](https://ijirt.org/article?manuscript=182948). The report-based reference implementation in this repository has no verified accuracy, frame-rate, or power measurements on the original hardware. See the [evaluation protocol](docs/EVALUATION.md).
 
 ## Constraints and roadmap
 
